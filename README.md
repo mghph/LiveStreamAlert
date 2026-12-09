@@ -1,3 +1,5 @@
+<img width="929" height="492" alt="Screenshot 2026-12-09 215442" src="https://github.com/user-attachments/assets/628aa804-7bca-4c25-b99d-9b9bdf9971d0" />
+
 [README.md](https://github.com/user-attachments/files/36114946/README.md)
 # MgHpAlert
 
